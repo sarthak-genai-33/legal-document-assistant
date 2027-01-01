@@ -1,0 +1,14 @@
+[
+  {"question": "How many days of notice are needed during probation?", "expected": "15 days"},
+  {"question": "What is the annual base salary?", "expected": "18,00,000"},
+  {"question": "How many days of paid leave does the employee get?", "expected": "24 days"},
+  {"question": "How much unused leave can be carried forward?", "expected": "10 unused days"},
+  {"question": "How long does confidentiality last after employment ends?", "expected": "two years"},
+  {"question": "What written notice is required to terminate after probation?", "expected": "60 days"},
+  {"question": "When must laptops and access cards be returned?", "expected": "seven days"},
+  {"question": "Which courts have jurisdiction over this agreement?", "expected": "Bengaluru"},
+  {"question": "When does the employee start?", "expected": "1 April 2025"},
+  {"question": "Which bank holidays does the cafeteria close on?", "expected": null},
+  {"question": "Does the contract include stock options?", "expected": null},
+  {"question": "Who pays for relocation flights?", "expected": null}
+]
